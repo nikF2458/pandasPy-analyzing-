@@ -1,0 +1,42 @@
+[
+  {
+    "Car":"Abarth 500 Assetto Corse",
+    "Layout":"FF",
+    "Balance_Note":"Front weight bias, predictable grip",
+    "Power (hp in game)":193.0,
+    "Weight (kg in game)":932.0,
+    "Hp per ton":207.0815451
+  },
+  {
+    "Car":"Abarth 500 EsseEsse",
+    "Layout":"FF",
+    "Balance_Note":"Front weight bias, predictable grip",
+    "Power (hp in game)":160.0,
+    "Weight (kg in game)":1025.0,
+    "Hp per ton":156.097561
+  },
+  {
+    "Car":"Abarth 500 EsseEsse Step1",
+    "Layout":"FF",
+    "Balance_Note":"Front weight bias, predictable grip",
+    "Power (hp in game)":175.0,
+    "Weight (kg in game)":1025.0,
+    "Hp per ton":170.7317073
+  },
+  {
+    "Car":"Abarth 595 SS",
+    "Layout":"RR",
+    "Balance_Note":"Rear weight bias under braking",
+    "Power (hp in game)":32.0,
+    "Weight (kg in game)":470.0,
+    "Hp per ton":68.08510638
+  },
+  {
+    "Car":"Abarth 595 SS Step 1",
+    "Layout":"RR",
+    "Balance_Note":"Rear weight bias under braking",
+    "Power (hp in game)":32.0,
+    "Weight (kg in game)":470.0,
+    "Hp per ton":68.08510638
+  }
+]

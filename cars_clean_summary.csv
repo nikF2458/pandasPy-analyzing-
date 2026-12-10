@@ -1,0 +1,76 @@
+Car,Layout,Balance_Note,Power (hp in game),Weight (kg in game),Hp per ton
+Abarth 500 Assetto Corse,FF,"Front weight bias, predictable grip",193.0,932.0,207.0815451
+Abarth 500 EsseEsse,FF,"Front weight bias, predictable grip",160.0,1025.0,156.097561
+Abarth 500 EsseEsse Step1,FF,"Front weight bias, predictable grip",175.0,1025.0,170.7317073
+Abarth 595 SS,RR,Rear weight bias under braking,32.0,470.0,68.08510638
+Abarth 595 SS Step 1,RR,Rear weight bias under braking,32.0,470.0,68.08510638
+Abarth 595 SS Step 2,RR,Rear weight bias under braking,65.0,470.0,138.2978723
+Alfa Romeo Giulietta QV,FF,"Front weight bias, predictable grip",235.0,1390.0,169.0647482
+Alfa Romeo Giulietta QV Launch Edition 2014,FF,"Front weight bias, predictable grip",240.0,1390.0,172.6618705
+Alfa Romeo GTA,FR,"Front-mid/front engine, rear drive",170.0,750.0,226.6666667
+Alfa Romeo Mito QV,FF,"Front weight bias, predictable grip",168.0,1140.0,147.3684211
+Audi R8 LMS Ultra,MR,"Mid engine, balanced rotation",570.0,1250.0,456.0
+BMW 1M,FR,"Front-mid/front engine, rear drive",340.0,1495.0,227.4247492
+BMW 1M Stage 3,FR,"Front-mid/front engine, rear drive",400.0,1495.0,267.5585284
+BMW M235i Racing,FR,"Front-mid/front engine, rear drive",333.0,1424.0,233.8483146
+BMW M3 E30,FR,"Front-mid/front engine, rear drive",238.0,1200.0,198.3333333
+BMW M3 E30 Drift,FR,"Front-mid/front engine, rear drive",343.0,1150.0,298.2608696
+BMW M3 E30 DTM,FR,"Front-mid/front engine, rear drive",350.0,945.0,370.3703704
+BMW M3 E30 Group A,FR,"Front-mid/front engine, rear drive",290.0,945.0,306.8783069
+BMW M3 E30 Step1,FR,"Front-mid/front engine, rear drive",238.0,1200.0,198.3333333
+BMW M3 E92,FR,"Front-mid/front engine, rear drive",414.0,1605.0,257.9439252
+BMW M3 E92 drift,FR,"Front-mid/front engine, rear drive",414.0,1605.0,257.9439252
+BMW M3 E92 Step1,FR,"Front-mid/front engine, rear drive",414.0,1605.0,257.9439252
+BMW M3 GT2,FR,"Front-mid/front engine, rear drive",485.0,1245.0,389.5582329
+BMW M4,FR,"Front-mid/front engine, rear drive",431.0,1572.0,274.173028
+BMW M4 Akrapovic,FR,"Front-mid/front engine, rear drive",445.0,1572.0,283.0788804
+BMW Z4 E89,FR,"Front-mid/front engine, rear drive",330.0,1605.0,205.6074766
+BMW Z4 E89 Drift,FR,"Front-mid/front engine, rear drive",390.0,1525.0,255.7377049
+BMW Z4 E89 Step1,FR,"Front-mid/front engine, rear drive",330.0,1605.0,205.6074766
+BMW Z4 GT3,FR,"Front-mid/front engine, rear drive",530.0,1265.0,418.972332
+Ferrari F138,MR,"Mid engine, balanced rotation",763.0,642.0,1188.47352
+Ferrari SF15-T,MR,"Mid engine, balanced rotation",840.0,702.0,1196.581197
+Ford Escort RS1600,FR,"Front-mid/front engine, rear drive",260.0,885.0,293.7853107
+Ford GT40,MR,"Mid engine, balanced rotation",430.0,1025.0,419.5121951
+Ford Mustang 2015,FR,"Front-mid/front engine, rear drive",435.0,1680.0,258.9285714
+Lamborghini Countach,MR,"Mid engine, balanced rotation",442.0,1490.0,296.6442953
+Lamborghini Countach S1,MR,"Mid engine, balanced rotation",442.0,1490.0,296.6442953
+Lamborghini Huracan GT3,MR,"Mid engine, balanced rotation",600.0,1239.0,484.2615012
+Lamborghini Huracan ST,MR,"Mid engine, balanced rotation",620.0,1270.0,488.1889764
+Lamborghini Miura P400 SV,MR,"Mid engine, balanced rotation",385.0,1245.0,309.2369478
+Lotus 72D,MR,"Mid engine, balanced rotation",440.0,550.0,800.0
+Lotus 98T,MR,"Mid engine, balanced rotation",1000.0,523.0,1912.045889
+Lotus Type 25,MR,"Mid engine, balanced rotation",195.0,451.0,432.3725055
+Lotus Type 49,MR,"Mid engine, balanced rotation",410.0,575.0,713.0434783
+Maserati 250F 6C,FR,"Front-mid/front engine, rear drive",270.0,670.0,402.9850746
+Maserati 250F T2 12C,FR,"Front-mid/front engine, rear drive",310.0,670.0,462.6865672
+Maserati GranTurismo MC GT4,FR,"Front-mid/front engine, rear drive",430.0,1410.0,304.964539
+Mazda MX5 Cup,FR,"Front-mid/front engine, rear drive",160.0,908.0,176.2114537
+Mazda MX5 ND,FR,"Front-mid/front engine, rear drive",160.0,1058.0,151.2287335
+Mazda RX-7 Spirit R,FR,"Front-mid/front engine, rear drive",276.0,1270.0,217.3228346
+Mazda RX-7 Tuned,FR,"Front-mid/front engine, rear drive",444.0,1392.0,318.9655172
+McLaren F1 GTR,MR,"Mid engine, balanced rotation",595.0,1010.0,589.1089109
+Mercedes SLS AMG,FR,"Front-mid/front engine, rear drive",571.0,1620.0,352.4691358
+Mercedes SLS AMG GT3,FR,"Front-mid/front engine, rear drive",520.0,1265.0,411.0671937
+Mercedes-Benz 190E EVO II,FR,"Front-mid/front engine, rear drive",370.0,980.0,377.5510204
+Mercedes-Benz AMG GT3,FR,"Front-mid/front engine, rear drive",520.0,1265.0,411.0671937
+Nissan 370z Nismo,FR,"Front-mid/front engine, rear drive",350.0,1498.0,233.6448598
+Porsche 911 3.0 RSR,RR,Rear weight bias under braking,280.0,839.0,333.7306317
+Porsche 911 991.2 Carrera S,RR,Rear weight bias under braking,420.0,1505.0,279.0697674
+Porsche 911 GT1,MR,"Mid engine, balanced rotation",600.0,950.0,631.5789474
+Porsche 911 GT3 RS,RR,Rear weight bias under braking,500.0,1420.0,352.1126761
+Porsche 919 Hybrid 2015,MR,"Mid engine, balanced rotation",900.0,875.0,1028.571429
+"Porsche 935/78 (""Moby Dick"")",RR,Rear weight bias under braking,845.0,1025.0,824.3902439
+Porsche 962c long tail,MR,"Mid engine, balanced rotation",700.0,850.0,823.5294118
+Porsche 962c short tail,MR,"Mid engine, balanced rotation",700.0,850.0,823.5294118
+RUF CTR Yellowbird,RR,Rear weight bias under braking,469.0,1147.0,408.8927637
+RUF RT12 R,RR,Rear weight bias under braking,730.0,1495.0,488.2943144
+SCG 003C,MR,"Mid engine, balanced rotation",530.0,1350.0,392.5925926
+Shelby Cobra 427 S/C,FR,"Front-mid/front engine, rear drive",500.0,1110.0,450.4504505
+Toyota AE86,FR,"Front-mid/front engine, rear drive",122.0,925.0,131.8918919
+Toyota AE86 Drift,FR,"Front-mid/front engine, rear drive",185.0,920.0,201.0869565
+Toyota AE86 Tuned,FR,"Front-mid/front engine, rear drive",200.0,900.0,222.2222222
+Toyota GT86,FR,"Front-mid/front engine, rear drive",200.0,1250.0,160.0
+Toyota Supra MKIV,FR,"Front-mid/front engine, rear drive",280.0,1510.0,185.4304636
+Toyota Supra MKIV Drift,FR,"Front-mid/front engine, rear drive",624.0,1505.0,414.6179402
+Toyota Supra MKIV Time Attack,FR,"Front-mid/front engine, rear drive",690.0,1505.0,458.4717608

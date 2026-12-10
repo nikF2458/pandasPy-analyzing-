@@ -1,0 +1,13 @@
+
+{
+  "1": "python pandasPy.py pandasPy/01_inspect.py",
+  "2": "python pandasPy.py pandasPy/02_clean_features.py",
+  "3": "python pandasPy.py pandasPy/03_filter_sort.py",
+  "4": "python pandasPy.py pandasPy/04_group_aggregate.py",
+  "5": "python pandasPy.py pandasPy/05_missing_strings.py",
+  "6": "python pandasPy.py pandasPy/06_transform_bin.py",
+  "7": "python pandasPy.py pandasPy/07_select_reshape.py",
+  "8": "python pandasPy.py pandasPy/08_combine_export.py",
+  "9": "python pandasPy.py pandasPy/09_extras_cleanup.py"
+}
+
